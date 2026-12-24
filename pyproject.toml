@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-contract"
+version = "0.1.0"
+description = "Contract testing & security gate for AI agent SKILL.md, AGENTS.md, CLAUDE.md & rule files."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Orcunboyuk" }]
+keywords = ["ai-agents", "prompt-engineering", "skills", "security", "prompt-injection", "cli", "python"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://github.com/Orcunboyuk/prompt-contract"
+Repository = "https://github.com/Orcunboyuk/prompt-contract"
+
+[project.scripts]
+prompt-contract = "prompt_contract.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
